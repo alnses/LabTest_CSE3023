@@ -1,0 +1,626 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 16 Jun 2026, 2:43:39 PM
+    Author     : MP2-4
+*/
+
+
+
+
+html,body{
+    height:100%;
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f7f8fb;
+    color:#222
+}
+a{
+    color:#0b6efd;
+    text-decoration:none
+}
+a:hover{
+    text-decoration:underline
+}
+
+/* Layout */
+header{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px 20px;
+    background:#ffffff;
+    border-bottom:1px solid #e6e9ef
+}
+header img{
+    width:56px;
+    height:56px;
+    object-fit:cover;
+    border-radius:6px;
+    background:#e9eef8
+}
+header h1{
+    font-size:20px;
+    margin:0;
+    color:#183152
+}
+
+/* Page container */
+.container{
+    max-width:960px;
+    margin:24px auto;
+    padding:0 16px
+}
+
+/* Navigation (used on index.jsp) */
+nav ul{
+    list-style:none;
+    padding:0;
+    margin:8px 0;
+    display:flex;
+    gap:12px
+}
+nav li{
+    display:inline
+}
+nav a{
+    display:inline-block;
+    padding:8px 12px;
+    border-radius:6px;
+    background:transparent;
+    border:1px solid transparent
+}
+nav a:hover{
+    background:#eef4ff;
+    border-color:#d6e6ff
+}
+
+/* Forms */
+form{
+    background:#fff;
+    padding:18px;
+    border:1px solid #e6e9ef;
+    border-radius:8px;
+    max-width:640px
+}
+label{
+    display:block;
+    margin-bottom:10px;
+    font-size:14px
+}
+input[type="text"],select,input[type="datetime-local"],textarea{
+    width:100%;
+    box-sizing:border-box;
+    padding:10px;
+    border:1px solid #ccd6e6;
+    border-radius:6px;
+    background:#fff;
+    font-size:14px;
+    color:#222
+}
+button{
+    background:#0b6efd;
+    color:#fff;
+    border:none;
+    padding:10px 14px;
+    border-radius:6px;
+    font-size:14px;
+    cursor:pointer
+}
+button:hover{
+    background:#095ad6
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.625rem 1.25rem;
+    font-weight: 500;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--brand);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--brand-hover);
+}
+
+.btn-danger {
+    background-color: var(--danger);
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: var(--danger-hover);
+}
+
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    border:1px solid #e6e9ef;
+    margin-top:12px
+}
+th,td{
+    padding:10px;
+    text-align:left;
+    border-bottom:1px solid #f1f4f8;
+    font-size:14px
+}
+thead th{
+    background:#f3f7fb;
+    color:#183152;
+    font-weight:600
+}
+tbody tr:nth-child(even){
+    background:#fbfcfe
+}
+
+/* Empty state */
+.empty{
+    padding:16px;
+    background:#fff;
+    border:1px dashed #e0e6ef;
+    border-radius:6px;
+    color:#666
+}
+
+/* Footer */
+footer{
+    margin-top:20px;
+    padding:12px 20px;
+    background:#fff;
+    border-top:1px solid #e6e9ef;
+    text-align:right;
+    font-size:12px;
+    color:#666
+}
+
+/* Responsive */
+@media (max-width:640px){
+    header{
+        padding:10px
+    }
+    nav ul{
+        flex-direction:column
+    }
+    form{
+        padding:14px
+    }
+    th,td{
+        padding:8px;
+        font-size:13px
+    }
+}
+
+/* ...existing code... */
+body {
+    background: #f5f7fb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border: 5px solid #198754;
+}
+
+/* ===== SUBJECT MODULE ===== */
+
+.subject-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+.subject-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.subject-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.subject-title h1 {
+    color: #198754;
+    margin-bottom: 8px;
+}
+
+.subject-title p {
+    color: #777;
+    margin: 0;
+}
+
+/* ===== FORM ===== */
+
+.subject-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.subject-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.subject-form input:focus {
+    outline: none;
+    border-color: #198754;
+}
+
+.subject-btn {
+    background: #198754;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.subject-btn:hover {
+    background: #146c43;
+}
+
+/* ===== TABLE ===== */
+
+.subject-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.subject-table th {
+    background: #198754;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.subject-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.subject-table tr:hover {
+    background: #fafafa;
+}
+
+/* ===== BUTTONS ===== */
+
+.edit-btn {
+    background: #0d6efd;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-right: 5px;
+    display: inline-block;
+}
+
+.delete-btn {
+    background: crimson;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.edit-btn:hover {
+    background: #0b5ed7;
+}
+
+.delete-btn:hover {
+    background: darkred;
+}
+
+.top-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.back-btn {
+    background: #444;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.add-btn {
+    background: #198754;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.back-btn:hover {
+    background: black;
+}
+
+.add-btn:hover {
+    background: #146c43;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  transition: transform .08s ease, box-shadow .08s ease, background .08s ease;
+}
+
+.back-btn .icon {
+  display:inline-block;
+  width:20px;
+  text-align:center;
+  font-size:16px;
+  line-height:1;
+}
+
+.back-btn:focus {
+  outline: 3px solid rgba(25,135,84,0.18);
+  outline-offset: 2px;
+}
+
+.back-btn.fixed {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 9999;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+@media (max-width:420px){
+  .back-btn.fixed { left: 10px; top: 10px; padding: 8px 10px; }
+}
+
+/* subtle hover lift */
+.back-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.09); }
+
+body {
+    background: #f5f7fb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border: 5px solid #198754;
+}
+
+/* ===== SUBJECT MODULE ===== */
+
+.subject-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+.subject-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.subject-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.subject-title h1 {
+    color: #198754;
+    margin-bottom: 8px;
+}
+
+.subject-title p {
+    color: #777;
+    margin: 0;
+}
+
+/* ===== FORM ===== */
+
+.subject-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.subject-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.subject-form input:focus {
+    outline: none;
+    border-color: #198754;
+}
+
+.subject-btn {
+    background: #198754;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.subject-btn:hover {
+    background: #146c43;
+}
+
+/* ===== TABLE ===== */
+
+.subject-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.subject-table th {
+    background: #198754;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.subject-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.subject-table tr:hover {
+    background: #fafafa;
+}
+
+/* ===== BUTTONS ===== */
+
+.edit-btn {
+    background: #0d6efd;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-right: 5px;
+    display: inline-block;
+}
+
+.delete-btn {
+    background: crimson;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.edit-btn:hover {
+    background: #0b5ed7;
+}
+
+.delete-btn:hover {
+    background: darkred;
+}
+
+.top-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.back-btn {
+    background: #444;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.add-btn {
+    background: #198754;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.back-btn:hover {
+    background: black;
+}
+
+.add-btn:hover {
+    background: #146c43;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  transition: transform .08s ease, box-shadow .08s ease, background .08s ease;
+}
+
+.back-btn .icon {
+  display:inline-block;
+  width:20px;
+  text-align:center;
+  font-size:16px;
+  line-height:1;
+}
+
+.back-btn:focus {
+  outline: 3px solid rgba(25,135,84,0.18);
+  outline-offset: 2px;
+}
+
+.back-btn.fixed {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 9999;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+@media (max-width:420px){
+  .back-btn.fixed { left: 10px; top: 10px; padding: 8px 10px; }
+}
+
+/* subtle hover lift */
+.back-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.09); }
+
